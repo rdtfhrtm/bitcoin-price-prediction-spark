@@ -2,7 +2,7 @@ import yfinance as yf
 import pandas as pd
 import os
 
-def fetch_btc_data(start_date, raw_folder="data/raw"):
+def fetch_btc_data(start_date, raw_folder="../data/raw"):
     # Create folder 
     os.makedirs(raw_folder, exist_ok=True)
     
